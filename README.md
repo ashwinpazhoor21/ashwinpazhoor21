@@ -28,11 +28,9 @@ Swift · AppKit · SwiftUI · SQLite
 
 ## Background
 
-| | |
-|---|---|
-| **IBM** | Software Engineer, 2026 to present. Software Engineering Intern, 2025. |
-| **University of Illinois Urbana-Champaign** | Master of Computer Science, expected 2027. Artificial intelligence, machine learning and distributed systems. |
-| **University of California, Santa Cruz** | B.S. Computer Science, 2026. |
+- **IBM.** Software Engineer, 2026 to present. Software Engineering Intern, 2025.
+- **University of Illinois Urbana-Champaign.** Master of Computer Science, expected 2027. Artificial intelligence, machine learning and distributed systems.
+- **University of California, Santa Cruz.** B.S. Computer Science, 2026.
 
 ## Tools I reach for
 
