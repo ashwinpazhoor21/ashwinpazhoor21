@@ -1,82 +1,45 @@
-# Hi, I'm Ashwin Pazhoor 👋
+# Ashwin Pazhoor
 
-I'm a Computer Science student at UC Santa Cruz (Class of 2026).  
-I’m interested in AI, systems, and building practical software that people actually use.
+Software engineer at IBM and Master of Computer Science student at the University of Illinois Urbana-Champaign.
 
-Recently, I’ve been focused on building native Apple apps and AI-powered tools, along with systems and performance engineering work from my internships.
+At IBM I build LLM agent systems for enterprise operations: multi-agent orchestration with LangGraph, tool routing over MCP and REST, retrieval, and the evaluation that decides whether an agent is ready to ship. Before that I interned on IBM i performance, working on low-level C in the operating system and on Python infrastructure for benchmarking IBM Power systems.
 
----
+On my own time I build search and data systems end to end, and I try to finish them properly: tests, CI, a write-up, and results that can be reproduced from the repository.
 
-## 🚀 Current Projects
+## Selected projects
 
-### FocusOS (macOS)
-A native macOS productivity app built with Swift and AppKit.
+### [CodeLocator](https://github.com/ashwinpazhoor21/Code-Locator)
 
-- Tracks deep work sessions and usage patterns  
-- Uses SQLite for structured local data storage  
-- Designed to later integrate AI-driven insights  
-- Built with a strong focus on clean architecture and performance  
+Given a bug report, ranks the files of a Python repository by how likely they are to need the fix. It fuses BM25 over code-aware tokens with code embeddings using reciprocal rank fusion. On 150 real issues from SWE-bench Lite, the hybrid puts the right file in the top 10 for 90% of them, 7 to 11 points above keyword search at every cutoff. It ships as a CLI, a Python API and a web app, with an incremental index and every result table reproducible from saved runs.
 
----
+Python · PyTorch · sentence-transformers · Streamlit
 
-### KeepOrCut (iOS)
-A privacy-first photo triage app built with SwiftUI and Apple Vision.
+### [StreetFill](https://github.com/ashwinpazhoor21/StreetFill)
 
-- Users label photos as Keep, Maybe, or Delete  
-- Images are converted into Vision embeddings  
-- A lightweight on-device classifier learns user preferences over time  
-- All processing runs locally on the device  
+Tracks which streets in a city you have run and plans loop routes over the ones you haven't. A pipeline builds a SQLite street pack from OpenStreetMap and USGS elevation, a matcher snaps noisy Apple Health GPS traces to street segments, and a route generator searches a weighted graph for loops within 5% of a target distance. Standard-library Python with 398 tests in CI; the iPhone app will be ported from it.
 
----
+Python · SQLite · OpenStreetMap · GitHub Actions
 
-## 🏗 Other Projects
+### [FocusOS](https://github.com/ashwinpazhoor21/FocusOS)
 
-### Currency Converter Web App
-A real-time currency converter built with JavaScript and Django.
+A macOS menu bar app that samples the frontmost application, rebuilds the day into focus sessions in a local SQLite database, and reports the longest focus block, context switches and the split between deep work, shallow work and distraction.
 
-- API integration for exchange rates  
-- Backend routing and data handling  
-- Clean, responsive frontend  
+Swift · AppKit · SwiftUI · SQLite
 
-### Text Editor in C
-A low-level text editor built in C.
+## Background
 
-- Manual memory management  
-- Efficient file I/O  
-- Focused on data structures and performance  
+| | |
+|---|---|
+| **IBM** | Software Engineer, 2026 to present. Software Engineering Intern, 2025. |
+| **University of Illinois Urbana-Champaign** | Master of Computer Science, expected 2027. Artificial intelligence, machine learning and distributed systems. |
+| **University of California, Santa Cruz** | B.S. Computer Science, 2026. |
 
-### SereneAI
-A research-focused AI project exploring model evaluation and generative systems using Python.
+## Tools I reach for
 
----
+**Languages:** Python, C, C++, Swift, JavaScript, SQL<br>
+**AI and retrieval:** PyTorch, LangGraph, LangChain, RAG, MCP, embeddings, BM25<br>
+**Building and shipping:** REST APIs, SQLite, GCP, Firebase, pytest, GitHub Actions
 
-## 🏢 Experience
+## Contact
 
-**IBM – Software Engineering Intern (Power Systems)**  
-Worked on performance automation, testing workflows, and system-level tooling.
-
-**NASA – Systems Engineering Intern**  
-Worked on simulation-based modeling and validation for aerospace systems.
-
-**Tech4Good Lab – AI Research**  
-Built AI-powered tools and chatbot systems.
-
----
-
-## 🛠 Tech Stack
-
-**Languages:**  
-Python, Swift, C, C++, JavaScript, SQL  
-
-**Frameworks & Tools:**  
-SwiftUI, AppKit, Django, React, Docker, Kubernetes, Git  
-
-**AI / ML:**  
-On-device ML, Vision embeddings, LLM-based tools  
-
----
-
-## 📫 Contact
-
-LinkedIn: https://www.linkedin.com/in/ashwin-pazhoor-4220a2219/  
-Email: apazhoor@ucsc.edu
+[LinkedIn](https://www.linkedin.com/in/ashwin-pazhoor-4220a2219/)
