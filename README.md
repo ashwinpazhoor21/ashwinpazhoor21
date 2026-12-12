@@ -31,12 +31,20 @@ Swift · AppKit · SwiftUI · SQLite
 - **IBM.** Software Engineer, 2026 to present. Software Engineering Intern, 2025.
 - **University of Illinois Urbana-Champaign.** Master of Computer Science, expected 2027. Artificial intelligence, machine learning and distributed systems.
 - **University of California, Santa Cruz.** B.S. Computer Science, 2026.
+- **Tech4Good Lab, UC Santa Cruz.** AI/ML research, 2024. LLM evaluation pipelines and retrieval-augmented systems.
+- **NASA.** Systems Engineering Intern, 2024. Simulation-based modeling and validation.
 
-## Tools I reach for
+## Skills
 
-**Languages:** Python, C, C++, Swift, JavaScript, SQL<br>
-**AI and retrieval:** PyTorch, LangGraph, LangChain, RAG, MCP, embeddings, BM25<br>
-**Building and shipping:** REST APIs, SQLite, GCP, Firebase, pytest, GitHub Actions
+| Area | What I work with |
+|---|---|
+| **Languages** | Python, C, C++, Swift, JavaScript, TypeScript, SQL, MATLAB |
+| **LLM agents** | LangGraph, LangChain, Model Context Protocol (MCP), multi-agent orchestration, tool routing, retrieval-augmented generation, agent and LLM evaluation, watsonx, OpenAI API |
+| **Machine learning and retrieval** | PyTorch, sentence-transformers, Hugging Face, embeddings, vector databases, BM25, rank fusion, reinforcement learning (PPO, DQN), Apple Vision |
+| **Backend** | REST APIs, FastAPI, WebSockets, Django, Flask, SQLite, Firebase, Google Cloud Platform |
+| **Systems and infrastructure** | Operating-system performance work in C on IBM i and IBM Power, benchmarking and profiling, multithreading and concurrency, Docker, Kubernetes, Ansible |
+| **Apps and frontend** | SwiftUI, AppKit, React, Streamlit, Chrome extensions (Manifest V3) |
+| **Engineering practice** | Git, GitHub Actions, pytest, test automation, regression testing |
 
 ## Contact
 
